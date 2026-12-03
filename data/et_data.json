@@ -42494,7 +42494,7 @@
   "windRun": 52.9,
   "gust": 23.2,
   "etr": 0.07,
-  "pkEt": 0.05,
+  "pkEt": 0.06,
   "eto": 0.05,
   "soil5cm": 49.8,
   "soil15cm": 48.0
@@ -42545,7 +42545,7 @@
   "windRun": 47.5,
   "gust": 10.4,
   "etr": 0.08,
-  "pkEt": 0.06,
+  "pkEt": 0.07,
   "eto": 0.05,
   "soil5cm": 48.5,
   "soil15cm": 46.1
@@ -42562,7 +42562,7 @@
   "windRun": 47.7,
   "gust": 10.2,
   "etr": 0.08,
-  "pkEt": 0.08,
+  "pkEt": 0.07,
   "eto": 0.06,
   "soil5cm": 48.0,
   "soil15cm": 45.6
@@ -42613,7 +42613,7 @@
   "windRun": 48.7,
   "gust": 9.7,
   "etr": 0.08,
-  "pkEt": 0.07,
+  "pkEt": 0.09,
   "eto": 0.06,
   "soil5cm": 45.9,
   "soil15cm": 44.0
@@ -42647,7 +42647,7 @@
   "windRun": 45.4,
   "gust": 8.8,
   "etr": 0.07,
-  "pkEt": 0.06,
+  "pkEt": 0.07,
   "eto": 0.05,
   "soil5cm": 45.1,
   "soil15cm": 43.3
@@ -42698,7 +42698,7 @@
   "windRun": 42.2,
   "gust": 11.9,
   "etr": 0.06,
-  "pkEt": 0.04,
+  "pkEt": 0.05,
   "eto": 0.04,
   "soil5cm": 45.4,
   "soil15cm": 43.7
@@ -42732,7 +42732,7 @@
   "windRun": 92.9,
   "gust": 18.8,
   "etr": 0.1,
-  "pkEt": 0.05,
+  "pkEt": 0.06,
   "eto": 0.06,
   "soil5cm": 44.0,
   "soil15cm": 43.2
@@ -42749,7 +42749,7 @@
   "windRun": 46.7,
   "gust": 8.9,
   "etr": 0.05,
-  "pkEt": 0.05,
+  "pkEt": 0.04,
   "eto": 0.04,
   "soil5cm": 40.7,
   "soil15cm": 40.9
@@ -42766,7 +42766,7 @@
   "windRun": 138.8,
   "gust": 41.0,
   "etr": 0.1,
-  "pkEt": 0.04,
+  "pkEt": 0.05,
   "eto": 0.06,
   "soil5cm": 41.1,
   "soil15cm": 41.2
@@ -42885,7 +42885,7 @@
   "windRun": 43.2,
   "gust": 7.4,
   "etr": 0.06,
-  "pkEt": 0.03,
+  "pkEt": 0.04,
   "eto": 0.04,
   "soil5cm": 38.6,
   "soil15cm": 37.4
@@ -42953,9 +42953,26 @@
   "windRun": 60.2,
   "gust": 16.9,
   "etr": 0.08,
-  "pkEt": 0.04,
+  "pkEt": 0.03,
   "eto": 0.05,
   "soil5cm": 41.2,
   "soil15cm": 38.9
+ },
+ {
+  "date": "2026-12-02",
+  "avgTemp": 36.2,
+  "maxTemp": 51.2,
+  "minTemp": 24.2,
+  "rhMax": 98.0,
+  "rhMin": 29.9,
+  "solarRad": 54.1,
+  "precip": 0.31,
+  "windRun": 46.6,
+  "gust": 13.4,
+  "etr": 0.05,
+  "pkEt": 0.02,
+  "eto": 0.04,
+  "soil5cm": 39.5,
+  "soil15cm": 39.0
  }
 ]
