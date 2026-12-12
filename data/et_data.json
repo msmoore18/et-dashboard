@@ -42698,7 +42698,7 @@
   "windRun": 42.2,
   "gust": 11.9,
   "etr": 0.06,
-  "pkEt": 0.06,
+  "pkEt": 0.05,
   "eto": 0.04,
   "soil5cm": 45.4,
   "soil15cm": 43.7
@@ -42732,7 +42732,7 @@
   "windRun": 92.9,
   "gust": 18.8,
   "etr": 0.1,
-  "pkEt": 0.08,
+  "pkEt": 0.09,
   "eto": 0.06,
   "soil5cm": 44.0,
   "soil15cm": 43.2
@@ -42749,7 +42749,7 @@
   "windRun": 46.7,
   "gust": 8.9,
   "etr": 0.05,
-  "pkEt": 0.05,
+  "pkEt": 0.06,
   "eto": 0.04,
   "soil5cm": 40.7,
   "soil15cm": 40.9
@@ -42766,7 +42766,7 @@
   "windRun": 138.8,
   "gust": 41.0,
   "etr": 0.1,
-  "pkEt": 0.05,
+  "pkEt": 0.04,
   "eto": 0.06,
   "soil5cm": 41.1,
   "soil15cm": 41.2
@@ -42783,7 +42783,7 @@
   "windRun": 41.5,
   "gust": 14.2,
   "etr": 0.04,
-  "pkEt": 0.03,
+  "pkEt": 0.04,
   "eto": 0.03,
   "soil5cm": 42.2,
   "soil15cm": 41.7
@@ -42817,7 +42817,7 @@
   "windRun": 30.4,
   "gust": 7.7,
   "etr": 0.03,
-  "pkEt": 0.02,
+  "pkEt": 0.03,
   "eto": 0.03,
   "soil5cm": 38.1,
   "soil15cm": 38.3
@@ -42834,7 +42834,7 @@
   "windRun": 54.1,
   "gust": 8.9,
   "etr": 0.05,
-  "pkEt": 0.05,
+  "pkEt": 0.04,
   "eto": 0.04,
   "soil5cm": 41.5,
   "soil15cm": 39.9
@@ -42851,7 +42851,7 @@
   "windRun": 40.5,
   "gust": 9.1,
   "etr": 0.05,
-  "pkEt": 0.04,
+  "pkEt": 0.05,
   "eto": 0.04,
   "soil5cm": 38.1,
   "soil15cm": 38.3
@@ -42885,7 +42885,7 @@
   "windRun": 43.2,
   "gust": 7.4,
   "etr": 0.06,
-  "pkEt": 0.03,
+  "pkEt": 0.04,
   "eto": 0.04,
   "soil5cm": 38.6,
   "soil15cm": 37.4
@@ -42970,7 +42970,7 @@
   "windRun": 46.6,
   "gust": 13.4,
   "etr": 0.05,
-  "pkEt": 0.01,
+  "pkEt": 0.02,
   "eto": 0.04,
   "soil5cm": 39.5,
   "soil15cm": 39.0
@@ -42987,7 +42987,7 @@
   "windRun": 15.2,
   "gust": 5.3,
   "etr": 0.02,
-  "pkEt": 0.0,
+  "pkEt": 0.01,
   "eto": 0.02,
   "soil5cm": 41.2,
   "soil15cm": 40.1
@@ -43004,7 +43004,7 @@
   "windRun": 53.5,
   "gust": 16.1,
   "etr": 0.04,
-  "pkEt": 0.02,
+  "pkEt": 0.01,
   "eto": 0.03,
   "soil5cm": 44.1,
   "soil15cm": 41.3
@@ -43038,7 +43038,7 @@
   "windRun": 34.9,
   "gust": 8.0,
   "etr": 0.02,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.02,
   "soil5cm": 39.5,
   "soil15cm": 39.0
@@ -43096,6 +43096,23 @@
  },
  {
   "date": "2026-12-10",
+  "avgTemp": 30.2,
+  "maxTemp": 48.5,
+  "minTemp": 19.8,
+  "rhMax": 92.2,
+  "rhMin": 34.1,
+  "solarRad": 117.4,
+  "precip": 0.0,
+  "windRun": 45.8,
+  "gust": 7.1,
+  "etr": 0.05,
+  "pkEt": 0.02,
+  "eto": 0.03,
+  "soil5cm": 36.0,
+  "soil15cm": 35.3
+ },
+ {
+  "date": "2026-12-11",
   "avgTemp": null,
   "maxTemp": null,
   "minTemp": null,
@@ -43112,7 +43129,7 @@
   "soil15cm": null
  },
  {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "avgTemp": null,
   "maxTemp": null,
   "minTemp": null,
