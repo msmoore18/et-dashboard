@@ -43140,7 +43140,7 @@
   "windRun": 40.0,
   "gust": 10.0,
   "etr": 0.03,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.02,
   "soil5cm": 33.2,
   "soil15cm": 34.6
@@ -43178,5 +43178,39 @@
   "eto": 0.02,
   "soil5cm": 32.5,
   "soil15cm": 34.2
+ },
+ {
+  "date": "2026-12-15",
+  "avgTemp": null,
+  "maxTemp": null,
+  "minTemp": null,
+  "rhMax": null,
+  "rhMin": null,
+  "solarRad": null,
+  "precip": null,
+  "windRun": null,
+  "gust": null,
+  "etr": null,
+  "pkEt": null,
+  "eto": null,
+  "soil5cm": null,
+  "soil15cm": null
+ },
+ {
+  "date": "2026-12-16",
+  "avgTemp": null,
+  "maxTemp": null,
+  "minTemp": null,
+  "rhMax": null,
+  "rhMin": null,
+  "solarRad": null,
+  "precip": null,
+  "windRun": null,
+  "gust": null,
+  "etr": null,
+  "pkEt": null,
+  "eto": null,
+  "soil5cm": null,
+  "soil15cm": null
  }
 ]
