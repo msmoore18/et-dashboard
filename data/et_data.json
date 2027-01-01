@@ -42970,7 +42970,7 @@
   "windRun": 46.6,
   "gust": 13.4,
   "etr": 0.05,
-  "pkEt": 0.02,
+  "pkEt": 0.01,
   "eto": 0.04,
   "soil5cm": 39.5,
   "soil15cm": 39.0
@@ -42987,7 +42987,7 @@
   "windRun": 15.2,
   "gust": 5.3,
   "etr": 0.02,
-  "pkEt": 0.01,
+  "pkEt": 0.0,
   "eto": 0.02,
   "soil5cm": 41.2,
   "soil15cm": 40.1
@@ -43089,7 +43089,7 @@
   "windRun": 35.2,
   "gust": 8.2,
   "etr": 0.03,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.02,
   "soil5cm": 33.0,
   "soil15cm": 34.8
@@ -43106,7 +43106,7 @@
   "windRun": 45.8,
   "gust": 7.1,
   "etr": 0.05,
-  "pkEt": 0.02,
+  "pkEt": 0.05,
   "eto": 0.03,
   "soil5cm": 36.0,
   "soil15cm": 35.3
@@ -43174,7 +43174,7 @@
   "windRun": 30.2,
   "gust": 5.8,
   "etr": 0.02,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.02,
   "soil5cm": 32.5,
   "soil15cm": 34.2
@@ -43242,7 +43242,7 @@
   "windRun": 36.3,
   "gust": 6.9,
   "etr": 0.03,
-  "pkEt": 0.02,
+  "pkEt": 0.01,
   "eto": 0.02,
   "soil5cm": 31.7,
   "soil15cm": 33.3
@@ -43276,7 +43276,7 @@
   "windRun": 50.2,
   "gust": 10.8,
   "etr": 0.05,
-  "pkEt": 0.01,
+  "pkEt": 0.03,
   "eto": 0.03,
   "soil5cm": 32.0,
   "soil15cm": 33.1
@@ -43293,7 +43293,7 @@
   "windRun": 181.8,
   "gust": 38.6,
   "etr": 0.13,
-  "pkEt": 0.05,
+  "pkEt": 0.06,
   "eto": 0.08,
   "soil5cm": 32.0,
   "soil15cm": 33.2
@@ -43310,7 +43310,7 @@
   "windRun": 72.9,
   "gust": 16.4,
   "etr": 0.03,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.02,
   "soil5cm": 32.1,
   "soil15cm": 33.4
@@ -43344,7 +43344,7 @@
   "windRun": 43.5,
   "gust": 9.0,
   "etr": 0.03,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.02,
   "soil5cm": 31.7,
   "soil15cm": 33.1
@@ -43429,7 +43429,7 @@
   "windRun": 44.5,
   "gust": 7.5,
   "etr": 0.04,
-  "pkEt": 0.03,
+  "pkEt": 0.02,
   "eto": 0.03,
   "soil5cm": 31.4,
   "soil15cm": 32.0
@@ -43450,5 +43450,22 @@
   "eto": 0.04,
   "soil5cm": 31.5,
   "soil15cm": 31.8
+ },
+ {
+  "date": "2026-12-31",
+  "avgTemp": 30.6,
+  "maxTemp": 46.1,
+  "minTemp": 18.5,
+  "rhMax": 91.7,
+  "rhMin": 39.6,
+  "solarRad": 77.3,
+  "precip": 0.0,
+  "windRun": 46.4,
+  "gust": 7.5,
+  "etr": 0.04,
+  "pkEt": 0.02,
+  "eto": 0.03,
+  "soil5cm": 31.7,
+  "soil15cm": 31.9
  }
 ]
